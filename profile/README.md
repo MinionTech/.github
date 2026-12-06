@@ -1,6 +1,6 @@
 # MinionTech
 
-Small, practical tools built by Derek Roberts in Victoria, BC.
+Small, practical tools, built in the open — contributions welcome.
 
 ## Active projects
 
