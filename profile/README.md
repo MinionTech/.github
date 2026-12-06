@@ -1,5 +1,3 @@
-<img src="../images/logo.png" width="120" alt="MinionTech logo">
-
 # MinionTech
 
 ## Active projects
